@@ -1,0 +1,114 @@
+The following nullable warnings are present in NServiceBus.Persistence.CosmosDB.csproj.
+Changes that make this list longer should not be approved.
+-----
+
+src/NServiceBus.Persistence.CosmosDB/Config/CosmosClientProvidedByConfiguration.cs
+  CS8618: Non-nullable property 'Client' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.CosmosDB/Config/PartitionKeyPath.cs
+  CS8765: Nullability of type of parameter 'obj' doesn't match overridden member (possibly because of nullability attributes).
+
+src/NServiceBus.Persistence.CosmosDB/InstallerSettings.cs
+  CS8618: Non-nullable property 'ContainerName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'DatabaseName' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'PartitionKeyPath' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/LogicalOutboxBehavior.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/OutboxContainerExtensions.cs
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/OutboxPersister.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/OutboxRecord.cs
+  CS8618: Non-nullable property 'Id' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/OutboxStorage.cs
+  CS8604: Possible null reference argument for parameter 'containerHolderResolver' in 'LogicalOutboxBehavior.LogicalOutboxBehavior(ContainerHolderResolver containerHolderResolver, JsonSerializer serializer, TransactionInformationConfiguration transactionConfiguration, bool readFallbackEnabled)'.
+  CS8604: Possible null reference argument for parameter 'containerHolderResolver' in 'OutboxPersister.OutboxPersister(ContainerHolderResolver containerHolderResolver, JsonSerializer serializer, string partitionKey, bool readFallbackEnabled, TransactionInformationConfiguration transactionConfiguration, int ttlInSeconds)'.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/PendingTransportOperationsExtensions.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8604: Possible null reference argument for parameter 'field' in 'MemberExpression Expression.Field(Expression? expression, FieldInfo field)'.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/ReadOnlyMemoryConverter.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8602: Dereference of a possibly null reference.
+  CS8603: Possible null reference return.
+  CS8604: Possible null reference argument for parameter 's' in 'byte[] Convert.FromBase64String(string s)'.
+  CS8765: Nullability of type of parameter 'existingValue' doesn't match overridden member (possibly because of nullability attributes).
+  CS8765: Nullability of type of parameter 'value' doesn't match overridden member (possibly because of nullability attributes).
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/SetAsDispatchedHolder.cs
+  CS8618: Non-nullable property 'ContainerHolder' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/StorageTransportOperation.cs
+  CS8618: Non-nullable property 'Headers' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'MessageId' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'Options' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.CosmosDB/Saga/CosmosSagaIdGenerator.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8604: Possible null reference argument for parameter 'sagaEntityTypeFullName' in 'Guid CosmosSagaIdGenerator.Generate(string sagaEntityTypeFullName, string correlationPropertyName, object correlationPropertyValue)'.
+
+src/NServiceBus.Persistence.CosmosDB/Saga/SagaOperations.cs
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Persistence.CosmosDB/Saga/SagaPersister.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8602: Dereference of a possibly null reference.
+  CS8619: Nullability of reference types in value of type '(bool sagaNotFound, TSagaData?)' doesn't match target type '(bool sagaNotFound, TSagaData sagaData)'.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/ContainerHolderResolver.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8602: Dereference of a possibly null reference.
+  CS8603: Possible null reference return.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/CosmosSynchronizedStorageSession.cs
+  CS8618: Non-nullable field 'storageSession' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/Operation.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8602: Dereference of a possibly null reference.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/SharedTransactionalBatch.cs
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/StorageSession.cs
+  CS8618: Non-nullable field 'releaseLockOperations' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/SynchronizedStorage.cs
+  CS8604: Possible null reference argument for parameter 'provideCosmosClient' in 'ContainerHolderResolver.ContainerHolderResolver(IProvideCosmosClient provideCosmosClient, ContainerInformation? defaultContainerInformation, string databaseName)'.
+  CS8621: Nullability of reference types in return type of 'lambda expression' doesn't match the target delegate 'Func<IServiceProvider, ICosmosStorageSession?>' (possibly because of nullability attributes).
+  CS8634: The type 'NServiceBus.ICosmosStorageSession?' cannot be used as type parameter 'TService' in the generic type or method 'ServiceCollectionServiceExtensions.AddScoped<TService>(IServiceCollection, Func<IServiceProvider, TService>)'. Nullability of type argument 'NServiceBus.ICosmosStorageSession?' doesn't match 'class' constraint.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/TransactionalBatchExtensions.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+
+src/NServiceBus.Persistence.CosmosDB/SynchronizedStorage/UserOperations.cs
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Persistence.CosmosDB/Testing/TestableCosmosSynchronizedStorageSession.cs
+  CS8618: Non-nullable property 'Container' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'NServiceBus.Persistence.CosmosDB.IWorkWithSharedTransactionalBatch.CurrentContextBag' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+  CS8618: Non-nullable property 'TransactionalBatch' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the property as nullable.
+
+src/NServiceBus.Persistence.CosmosDB/Transaction/ContainerInformationExtractor.Headers.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8601: Possible null reference assignment.
+
+src/NServiceBus.Persistence.CosmosDB/Transaction/ContainerInformationExtractor.Messages.cs
+  CS8601: Possible null reference assignment.
+
+src/NServiceBus.Persistence.CosmosDB/Transaction/PartitionKeyExtractor.Headers.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8601: Possible null reference assignment.
+  CS8625: Cannot convert null literal to non-nullable reference type.
+
+src/NServiceBus.Persistence.CosmosDB/Transaction/PartitionKeyExtractor.Messages.cs
+  CS8601: Possible null reference assignment.
