@@ -1,0 +1,23 @@
+The following trimming warnings are present in NServiceBus.Persistence.CosmosDB.csproj.
+Changes that make this list longer should not be approved.
+-----
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/OutboxOperations.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonConvert.SerializeObject(Object)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+  IL2026: Using member 'Newtonsoft.Json.Linq.JObject.FromObject(Object, JsonSerializer)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.CosmosDB/Outbox/OutboxStorage.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonSerializer.JsonSerializer()' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.CosmosDB/Saga/CosmosSagaIdGenerator.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonConvert.SerializeObject(Object)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.CosmosDB/Saga/SagaOperations.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonConvert.SerializeObject(Object)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+  IL2026: Using member 'Newtonsoft.Json.Linq.JObject.FromObject(Object, JsonSerializer)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.CosmosDB/Saga/SagaStorage.cs
+  IL2026: Using member 'Newtonsoft.Json.JsonSerializer.JsonSerializer()' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.
+
+src/NServiceBus.Persistence.CosmosDB/Utility/UpperCaseIdIntoLowerCaseIdContractResolver.cs
+  IL2026: Using member 'Newtonsoft.Json.Serialization.DefaultContractResolver.DefaultContractResolver()' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. Newtonsoft.Json relies on reflection over types that may be removed when trimming.

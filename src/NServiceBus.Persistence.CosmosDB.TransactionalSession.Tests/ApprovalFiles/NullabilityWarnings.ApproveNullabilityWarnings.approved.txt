@@ -1,0 +1,10 @@
+The following nullable warnings are present in NServiceBus.Persistence.CosmosDB.TransactionalSession.csproj.
+Changes that make this list longer should not be approved.
+-----
+
+src/NServiceBus.Persistence.CosmosDB.TransactionalSession/ControlMessageContainerInformationExtractor.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+
+src/NServiceBus.Persistence.CosmosDB.TransactionalSession/ControlMessagePartitionKeyExtractor.cs
+  CS8600: Converting null literal or possible null value to non-nullable type.
+  CS8602: Dereference of a possibly null reference.
